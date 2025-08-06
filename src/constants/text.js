@@ -1,0 +1,62 @@
+export const INTERVAL_OPTIONS = [
+  { label: { id: "1m", en: "1m" }, value: "1m" },
+  { label: { id: "3m", en: "3m" }, value: "3m" },
+  { label: { id: "15m", en: "15m" }, value: "15m" },
+  { label: { id: "30m", en: "30m" }, value: "30m" },
+  { label: { id: "1j", en: "1h" }, value: "1h" },
+  { label: { id: "4j", en: "4h" }, value: "4h" },
+  { label: { id: "1h", en: "1d" }, value: "1d" },
+  { label: { id: "1w", en: "1w" }, value: "1w" },
+  { label: { id: "1M", en: "1M" }, value: "1M" }
+];
+
+export const TEXT = {
+  id: {
+    searchPlaceholder: "Cari pair (contoh: BTCUSDT)",
+    noResult: "Tidak ada hasil",
+    selectPair: "Pilih pair dari daftar untuk melihat chart.",
+    listPairs: "Daftar Pair",
+    favorites: "Favorit",
+    allPairs: "Semua",
+    chartTitle: (interval) => `Candlestick Chart (${interval})`,
+    calculatorTitle: "🧮 Kalkulator Return",
+    modalLabel: "Modal",
+    modalCurrency: "Mata Uang",
+    entryLabel: "Harga Beli",
+    exitLabel: "Harga Jual",
+    unit: "Unit yang Dibeli",
+    nilaiJual: "Nilai Penjualan",
+    fee: "Estimasi Fee (0.6%)",
+    total: "Total Bersih Diterima",
+    profit: "Keuntungan Bersih",
+    darkModeToggle: "Toggle Dark Mode",
+    languageToggle: "Toggle Bahasa",
+    currencyIDR: "IDR",
+    currencyUSD: "USD",
+    watchlistToggle: "Tampilkan Favorit"
+  },
+  en: {
+    searchPlaceholder: "Search pair (e.g. BTCUSDT)",
+    noResult: "No results",
+    selectPair: "Select a pair from the list to view chart.",
+    listPairs: "Pair List",
+    favorites: "Favorites",
+    allPairs: "All",
+    chartTitle: (interval) => `Candlestick Chart (${interval})`,
+    calculatorTitle: "🧮 Return Calculator",
+    modalLabel: "Capital",
+    modalCurrency: "Currency",
+    entryLabel: "Entry Price",
+    exitLabel: "Exit Price",
+    unit: "Units Bought",
+    nilaiJual: "Sell Value",
+    fee: "Estimated Fee (0.6%)",
+    total: "Net Amount Received",
+    profit: "Net Profit",
+    darkModeToggle: "Toggle Dark Mode",
+    languageToggle: "Toggle Language",
+    currencyIDR: "IDR",
+    currencyUSD: "USD",
+    watchlistToggle: "Show Favorites"
+  }
+};
